@@ -1,5 +1,7 @@
 Welcome to the Book
-1. **หนังสือ R Programming สำหรับการวิเคราะห์และแสดงภาพด้วยข้อมูล**, ผศ.ประกายรัตน์ วิเศษสงวน และอาจารย์อมรวิทย์ วิเศษสงวน, มกราคม 2566
+**หนังสือ R Programming สำหรับการวิเคราะห์และแสดงภาพด้วยข้อมูล**
+โดย ผศ.ประกายรัตน์ วิเศษสงวน และอาจารย์อมรวิทย์ วิเศษสงวน
+ปีที่เผยแพร่ 2566 (2023)
 
 จำหน่ายผ่าน www.mebmarket.com และ www.ookbee.com
 ราคา 250 บาท
@@ -24,7 +26,10 @@ Welcome to the Book
 ***
  มีอะไรซ่อนอยู่ในข้อมูล --> เรามาขุด (mining data) มาเจาะลึกข้อมูล (inslight data) กัน!!!
 
-![image](https://user-images.githubusercontent.com/51775195/211233626-1ff62984-0631-4241-bbe1-d179dee774a0.png)
+![image](https://user-images.githubusercontent.com/51775195/211281376-d36f86ea-0af9-4e07-ab14-f9ad642618e0.png)
+
+![image](https://user-images.githubusercontent.com/51775195/211281891-c8415876-6771-4719-8aff-bd4e994072d9.png)
+
 
 
 
