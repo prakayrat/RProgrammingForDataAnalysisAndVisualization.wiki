@@ -27,11 +27,10 @@
 
 
 ***
- มีอะไรซ่อนอยู่ในข้อมูล --> เรามาขุด (mining data) มาเจาะลึกข้อมูล (inslight data) กัน!!!
 
 ![image](https://user-images.githubusercontent.com/51775195/211281376-d36f86ea-0af9-4e07-ab14-f9ad642618e0.png)
 
-
+[Resources and Code.](https://github.com/prakayrat/Book)
 
 
 
