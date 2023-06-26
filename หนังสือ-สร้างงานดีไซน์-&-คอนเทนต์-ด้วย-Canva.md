@@ -1,9 +1,10 @@
 
-![1](https://github.com/prakayrat/Book/assets/51775195/b2a60090-82dc-4207-a3e6-0a42d7b3a31d)
-![2](https://github.com/prakayrat/Book/assets/51775195/0d6da30e-1dfd-42c7-88c1-fdce137374de)
-![3](https://github.com/prakayrat/Book/assets/51775195/1380caef-3c2d-4d16-a971-65a9d936706b)
-![4](https://github.com/prakayrat/Book/assets/51775195/cecc313d-512a-4072-b8ee-9d8af681e1cc)
-![5](https://github.com/prakayrat/Book/assets/51775195/71d0fff7-6363-4f16-bdb9-6d3cfda01d89)
+![1](https://github.com/prakayrat/Book/assets/51775195/6d73d1c1-7659-44f4-8d4c-853b46f26f87)
+![2](https://github.com/prakayrat/Book/assets/51775195/08911f40-2047-4b4e-b545-73a2a5e1b3ec)
+![3](https://github.com/prakayrat/Book/assets/51775195/a9d731b8-1a72-4d9d-8b95-3b0fe03a0975)
+![4](https://github.com/prakayrat/Book/assets/51775195/036472f0-3a98-412d-8b8f-a00f13a2a929)
+![5](https://github.com/prakayrat/Book/assets/51775195/37c669b4-6795-4380-8ab2-65c62f6f3e8e)
+
 
 
 ภายในหนังสือ มี 12 บท แบ่งเป็น 3 ส่วน
