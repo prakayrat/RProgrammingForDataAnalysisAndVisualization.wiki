@@ -1,5 +1,4 @@
 **หนังสือ R Programming สำหรับการวิเคราะห์และแสดงข้อมูลด้วยภาพ**
-![R](https://github.com/prakayrat/Book/assets/51775195/252bea36-27ee-4619-82d7-0631adeb6c72)
 
 โดย ผศ.ประกายรัตน์ วิเศษสงวน และอาจารย์อมรวิทย์ วิเศษสงวน
 
@@ -8,7 +7,8 @@
 
 จำหน่ายผ่าน www.mebmarket.com และ www.ookbee.com
 
-ราคา 250 บาท
+ราคา 250 บาท  
+![R](https://github.com/prakayrat/Book/assets/51775195/252bea36-27ee-4619-82d7-0631adeb6c72)  
 
 จุดเด่นของหนังสือ 
   
