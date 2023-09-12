@@ -2,7 +2,8 @@
 
 โดย ผศ.ประกายรัตน์ วิเศษสงวน และอาจารย์อมรวิทย์ วิเศษสงวน
 
-ปีที่เผยแพร่ 2566 (2023)
+เผยแพร่ครั้งแรก : มกราคม 2566   
+ปรับปรุงล่าสุด : กันยายน 2566
 
 จำหน่ายผ่าน www.mebmarket.com และ www.ookbee.com
 
@@ -28,7 +29,9 @@
 
 ***
 
-![image](https://user-images.githubusercontent.com/51775195/211281376-d36f86ea-0af9-4e07-ab14-f9ad642618e0.png)
+![cover-front_bookR1](https://github.com/prakayrat/Book/assets/51775195/1fcef521-0270-4d61-a37f-8c56a278efa9)
+
+![cover-back_bookR](https://github.com/prakayrat/Book/assets/51775195/70dc9b6b-57c7-4251-bce6-1b1691113638)
 
 [Resources and Code.](https://github.com/prakayrat/Book)
 
