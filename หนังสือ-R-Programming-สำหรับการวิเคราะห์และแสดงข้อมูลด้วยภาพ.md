@@ -33,7 +33,7 @@
 
 * มีเนื้อหา 14 บท แต่ละบท มีแบบทดสอบ แบบฝึกหัดท้ายบท และเฉลยทั้งหมด
 * โปรแกรม RStudio เวอร์ชันล่าสุด (Dec, 2022)  
-![RStudio](https://github.com/prakayrat/Book/assets/51775195/ed2e8911-8ebf-4866-9981-1c083570e0d7)
+![RStudio](https://github.com/prakayrat/Book/assets/51775195/03cc7add-c1c4-4499-8494-69cd345a4930)
 
   
 * เหมาะกับผู้สนใจ การวิเคราะห์ข้อมูล และแสดงข้อมูลด้วยภาพ (data analysis and visualization)
