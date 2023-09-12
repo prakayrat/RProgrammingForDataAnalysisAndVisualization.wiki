@@ -9,8 +9,7 @@
 
 ราคา 250 บาท  
 
-![cover](https://github.com/prakayrat/Book/assets/51775195/461d2397-335e-4d5a-977c-06b1963d2dd7)
-
+![cover](https://github.com/prakayrat/Book/assets/51775195/3f12f240-42a5-40bc-801c-106c76680b94)
 
 
 จุดเด่นของหนังสือ 
