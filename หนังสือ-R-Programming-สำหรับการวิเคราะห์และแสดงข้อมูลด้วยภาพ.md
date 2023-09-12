@@ -8,14 +8,15 @@
 จำหน่ายผ่าน www.mebmarket.com และ www.ookbee.com
 
 ราคา 250 บาท  
-![cover](https://github.com/prakayrat/Book/assets/51775195/736d15e8-bb29-44ae-837d-d1580c452927)
+
+![cover](https://github.com/prakayrat/Book/assets/51775195/461d2397-335e-4d5a-977c-06b1963d2dd7)
 
 
 
 จุดเด่นของหนังสือ 
   
 * R Programming สามารถทำอะไรได้บ้าง?  
-  หนังสือเล่มนี้จะนำเสนอความสามารถบางส่วนของ R เช่น  
+  หนังสือเล่มนี้จะนำเสนอบางส่วน เช่น  
 > - วิเคราะห์ข้อมูลทางคณิตศาสตร์และสถิติ ทั้งตัวเลข และภาพกราฟิก   
 > - แสดงกราฟิกได้ทั้ง 2D, 3D
 > - Interactive Web Apps  
