@@ -8,7 +8,8 @@
 จำหน่ายผ่าน www.mebmarket.com และ www.ookbee.com
 
 ราคา 250 บาท  
-![R (1)](https://github.com/prakayrat/Book/assets/51775195/0ccba9fa-5a4d-4f54-9b63-d32a3aabb329)
+![cover](https://github.com/prakayrat/Book/assets/51775195/736d15e8-bb29-44ae-837d-d1580c452927)
+
 
 
 จุดเด่นของหนังสือ 
