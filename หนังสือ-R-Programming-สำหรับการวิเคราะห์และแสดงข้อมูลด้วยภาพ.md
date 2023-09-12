@@ -1,4 +1,5 @@
 **หนังสือ R Programming สำหรับการวิเคราะห์และแสดงข้อมูลด้วยภาพ**
+![R](https://github.com/prakayrat/Book/assets/51775195/252bea36-27ee-4619-82d7-0631adeb6c72)
 
 โดย ผศ.ประกายรัตน์ วิเศษสงวน และอาจารย์อมรวิทย์ วิเศษสงวน
 
@@ -28,10 +29,6 @@
 
 
 ***
-
-![cover-front_bookR1](https://github.com/prakayrat/Book/assets/51775195/1fcef521-0270-4d61-a37f-8c56a278efa9)
-
-![cover-back_bookR](https://github.com/prakayrat/Book/assets/51775195/70dc9b6b-57c7-4251-bce6-1b1691113638)
 
 [Resources and Code.](https://github.com/prakayrat/Book)
 
