@@ -16,22 +16,20 @@
   
 * R Programming สามารถทำอะไรได้บ้าง?  
   หนังสือเล่มนี้จะนำเสนอความสามารถบางส่วนของ R เช่น  
-> วิเคราะห์ข้อมูลทางคณิตศาสตร์และสถิติ ทั้งตัวเลข และภาพกราฟิก   
-> แสดงกราฟิกได้ทั้ง 2D, 3D
-> โต้ตอบกับผู้ใช้ด้วย Shiny  
-> Dashboard แบบ real-time จัด ตกแต่งได้อย่างอิสระ และสวยงาม   
-> Machine Learning :
-> >  Decision Tree
-> >  Random Forest
-> >  SVM
-> >  K-Means Clustering
-> >  Neural Networks  
+> - วิเคราะห์ข้อมูลทางคณิตศาสตร์และสถิติ ทั้งตัวเลข และภาพกราฟิก   
+> - แสดงกราฟิกได้ทั้ง 2D, 3D
+> - โต้ตอบกับผู้ใช้ด้วย Shiny  
+> - Dashboard  
+> - Machine Learning :
+> >  - Decision Tree
+> >  - Random Forest
+> >  - SVM
+> >  - K-Means Clustering
+> >  - Neural Networks  
 
-***
-
-> สร้าง Map ในรูปแบบต่างๆ พร้อมแสดง information  
-> ประมวลผลชุดข้อมูลขนาดใหญ่: RFM Analysis ใช้ในงานด้าน Marketing  
-> ประมวลผลภาพ  
+> - สร้าง Map ในรูปแบบต่างๆ พร้อมแสดง information  
+> - ประมวลผลชุดข้อมูลขนาดใหญ่: RFM Analysis ใช้ในงานด้าน Marketing  
+> - ประมวลผลภาพ  
 
 * มีเนื้อหา 14 บท แต่ละบท มีแบบทดสอบ แบบฝึกหัดท้ายบท และเฉลยทั้งหมด
 * โปรแกรม RStudio เวอร์ชันล่าสุด (Dec, 2022)  
