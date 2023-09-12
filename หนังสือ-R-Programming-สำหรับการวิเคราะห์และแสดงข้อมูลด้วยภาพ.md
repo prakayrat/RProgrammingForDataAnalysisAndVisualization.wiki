@@ -12,7 +12,9 @@
 จุดเด่นของหนังสือ 
 
 * เพื่อให้รู้ว่า R Programming สามารถทำอะไรได้บ้าง เช่น
-> > การวิเคราะห์ descriptive statistics, Machnine Learning: Decision Tree, Random Forest, SVM, Neural Network, K-Means Clustering
+> > วิเคราะห์ข้อมูลทางคณิตศาสตร์และสถิติ แสดงภาพกราฟิก โต้ตอบกับผู้ใช้ด้วย Shiny, Dashboard, Machine Learning,  
+ Decision Tree, Random Forest, SVM, K-Means Clustering, Neural Networks, Map,  
+ การประมวลผลชุดข้อมูลขนาดใหญ่: RFM Analysis และประมวลผลภาพ 
 
 > > แสดงข้อมูลด้วยภาพ (data visualization) เช่น แผนภูมิ กราฟ รูปแบบต่างๆ 
 
