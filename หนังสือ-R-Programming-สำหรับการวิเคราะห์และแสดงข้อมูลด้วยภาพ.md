@@ -15,16 +15,17 @@
 จุดเด่นของหนังสือ 
   
 * R Programming สามารถทำอะไรได้บ้าง?  
-
-หนังสือเล่มนี้จะนำเสนอความสามารถบางส่วนของ R เช่น  
+  หนังสือเล่มนี้จะนำเสนอความสามารถบางส่วนของ R เช่น  
 > วิเคราะห์ข้อมูลทางคณิตศาสตร์และสถิติ ทั้งตัวเลข และภาพกราฟิก   
 > แสดงกราฟิกได้ทั้ง 2D, 3D
 > โต้ตอบกับผู้ใช้ด้วย Shiny  
 > Dashboard แบบ real-time จัด ตกแต่งได้อย่างอิสระ และสวยงาม   
-> Machine Learning : Decision Tree, Random Forest, SVM, K-Means Clustering, Neural Networks  
-  สร้าง Model เพื่อการจัดกลุ่ม หรือ จำแนกกลุ่ม หรือทำนาย หรือคาดการณ์  
-![ml](https://github.com/prakayrat/Book/assets/51775195/555f491d-fc9f-4c7e-b034-2954ca35214d)
-  
+> Machine Learning :
+> >  Decision Tree
+> >  Random Forest
+> >  SVM
+> >  K-Means Clustering
+> >  Neural Networks  
 > สร้าง Map ในรูปแบบต่างๆ พร้อมแสดง information  
 > ประมวลผลชุดข้อมูลขนาดใหญ่: RFM Analysis ใช้ในงานด้าน Marketing  
 > ประมวลผลภาพ  
@@ -37,8 +38,8 @@
 * เหมาะกับผู้สนใจ การวิเคราะห์ข้อมูล และแสดงข้อมูลด้วยภาพ (data analysis and visualization)
 * เหมาะใช้ประกอบการสอน หรือประกอบการอบรม เกี่ยวกับการใช้งาน R Programming
 
-
 ***
+
 
 [Resources and Code.](https://github.com/prakayrat/Book)
 
