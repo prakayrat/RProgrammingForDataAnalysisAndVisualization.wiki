@@ -36,8 +36,8 @@
 ![RStudio](https://github.com/prakayrat/Book/assets/51775195/03cc7add-c1c4-4499-8494-69cd345a4930)
 
   
-* เหมาะใช้ประกอบการสอน หรือประกอบการอบรม เกี่ยวกับการใช้งาน R Programming
-
+* เหมาะใช้ประกอบการสอน หรือประกอบการอบรม เกี่ยวกับการใช้งาน R Programming 
+* https://learningroom.odoo.com/  
 ***
 
 
