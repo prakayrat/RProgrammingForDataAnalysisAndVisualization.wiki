@@ -14,12 +14,17 @@
 
 จุดเด่นของหนังสือ 
   
-* R Programming สามารถทำอะไรได้บ้าง เช่น  
+* R Programming สามารถทำอะไรได้บ้าง?  
 
- วิเคราะห์ข้อมูลทางคณิตศาสตร์และสถิติ แสดงภาพกราฟิก โต้ตอบกับผู้ใช้ด้วย Shiny, Dashboard,  
- Machine Learning, Decision Tree, Random Forest, SVM, K-Means Clustering, Neural Networks,  
- Map, ประมวลผลชุดข้อมูลขนาดใหญ่: RFM Analysis และประมวลผลภาพ 
-
+หนังสือเล่มนี้จะนำเสนอความสามารถบางส่วนของ R เช่น  
+> วิเคราะห์ข้อมูลทางคณิตศาสตร์และสถิติ  
+> แสดงภาพกราฟิก  
+> โต้ตอบกับผู้ใช้ด้วย Shiny  
+> Dashboard  
+> Machine Learning : Decision Tree, Random Forest, SVM, K-Means Clustering, Neural Networks  
+> Map  
+> ประมวลผลชุดข้อมูลขนาดใหญ่: RFM Analysis  
+> ประมวลผลภาพ  
 
 * มีเนื้อหา 14 บท แต่ละบท มีแบบทดสอบ แบบฝึกหัดท้ายบท และเฉลยทั้งหมด
 * โปรแกรม RStudio เวอร์ชันล่าสุด (Dec, 2022)  
