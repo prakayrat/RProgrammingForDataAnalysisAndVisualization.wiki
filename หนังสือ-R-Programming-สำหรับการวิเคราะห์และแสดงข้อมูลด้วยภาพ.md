@@ -33,11 +33,13 @@
 
 * มีเนื้อหา 14 บท แต่ละบท มีแบบทดสอบ แบบฝึกหัดท้ายบท และเฉลยทั้งหมด
 * โปรแกรม RStudio (Dec, 2022)  
-![RStudio](https://github.com/prakayrat/Book/assets/51775195/03cc7add-c1c4-4499-8494-69cd345a4930)
+
+![RStudio](https://github.com/prakayrat/Book/assets/51775195/99b418b1-4c0d-45b0-b51f-6dba4f968e12)
 
   
 * เหมาะใช้ประกอบการสอน หรือประกอบการอบรม เกี่ยวกับการใช้งาน R Programming 
 * https://learningroom.odoo.com/  
+
 ***
 
 
