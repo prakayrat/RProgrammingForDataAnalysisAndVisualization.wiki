@@ -26,6 +26,9 @@
 > >  SVM
 > >  K-Means Clustering
 > >  Neural Networks  
+
+***
+
 > สร้าง Map ในรูปแบบต่างๆ พร้อมแสดง information  
 > ประมวลผลชุดข้อมูลขนาดใหญ่: RFM Analysis ใช้ในงานด้าน Marketing  
 > ประมวลผลภาพ  
