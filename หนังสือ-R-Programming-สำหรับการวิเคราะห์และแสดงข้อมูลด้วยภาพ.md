@@ -5,6 +5,8 @@
 เผยแพร่ครั้งแรก : มกราคม 2566   
 ปรับปรุงล่าสุด : กันยายน 2566
 
+สั่งซื้อ คลิกที่นี่: [https://www.mebmarket.com/ebook-224452-R-Programming-สำหรับการวิเคราะห์และแสดงข้อมูลด้วยภาพ](https://www.mebmarket.com/ebook-224452-R-Programming-สำหรับการวิเคราะห์และแสดงข้อมูลด้วยภาพ)   
+
 จำหน่ายผ่าน www.mebmarket.com และ www.ookbee.com
 
 ราคา 250 บาท  
