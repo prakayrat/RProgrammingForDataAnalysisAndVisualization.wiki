@@ -27,4 +27,16 @@
 
 เหนือสิ่งอื่นใด Canva เป็นแพลตฟอร์มที่มองเห็นได้ง่าย ใช้งานง่าย และใช้งานได้อย่างสนุกสนาน
 
+
+***
+
+ติดต่อผู้เขียน
+[amornwit.bookwork@gmail.com](mailto:amornwit.bookwork@gmail.com)
+
+รับงานสอน และจัดอบรม
+
+
+***
+
+
 [link.](https://github.com/prakayrat/DesignAndContentInCanva)
