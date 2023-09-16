@@ -27,4 +27,4 @@
 
 เหนือสิ่งอื่นใด Canva เป็นแพลตฟอร์มที่มองเห็นได้ง่าย ใช้งานง่าย และใช้งานได้อย่างสนุกสนาน
 
-https://github.com/prakayrat/DesignAndContentInCanva
+[link.](https://github.com/prakayrat/DesignAndContentInCanva)
