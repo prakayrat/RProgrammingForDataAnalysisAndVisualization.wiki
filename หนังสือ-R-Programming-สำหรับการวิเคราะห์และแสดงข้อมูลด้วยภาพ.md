@@ -54,7 +54,7 @@
 ***
 
 
-[Resources and Code.](https://github.com/prakayrat/Book)
+[Resources and Code.](https://github.com/prakayrat/RProgrammingForDataAnalysisAndVisualization)
 
 
 
