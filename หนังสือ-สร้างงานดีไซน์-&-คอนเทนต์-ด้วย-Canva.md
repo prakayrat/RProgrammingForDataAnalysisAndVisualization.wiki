@@ -1,9 +1,13 @@
-สั่งซื้อ คลิกที่นี่ (หนังสือสร้างงานดีไซน์&คอนเทนต์ด้วย Canva)[https://www.mebmarket.com/index.php?action=BookDetails&book_id=250777]  
-หรือ [หนังสือสร้างงานดีไซน์&คอนเทนต์ด้วย Canva] (https://www.ookbee.com/shop/book/583433ff-d63a-407e-b78e-3959d84eb5ae/สร้างงานดีไซน์-คอนเทนต์-ด้วย-canva)   
+
+***   
+
+สั่งซื้อ คลิกที่นี่    
+[หนังสือสร้างงานดีไซน์&คอนเทนต์ด้วย Canva : mebmarket ](https://www.mebmarket.com/index.php?action=BookDetails&book_id=250777)     
+หรือ    
+[หนังสือสร้างงานดีไซน์&คอนเทนต์ด้วย Canva : ookbee: ] (https://www.ookbee.com/shop/book/583433ff-d63a-407e-b78e-3959d84eb5ae/สร้างงานดีไซน์-คอนเทนต์-ด้วย-canva)    
    
 
-
-***
+***   
 
 
 ![1](https://github.com/prakayrat/Book/assets/51775195/6d73d1c1-7659-44f4-8d4c-853b46f26f87)
