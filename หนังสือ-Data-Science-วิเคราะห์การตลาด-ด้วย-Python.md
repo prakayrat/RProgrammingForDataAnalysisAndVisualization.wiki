@@ -3,10 +3,10 @@
 
 * นอกจาก R และ Canva แล้ว  
 
-ผู้แต่งกำลังแต่งหนังสือเกี่ยวกับ Python  
+ยังมีหนังสืออีกเล่ม เกี่ยวกับการใช้ Python  
 ซึ่งเป็นภาษาโปรแแกรมมิ่งที่ได้รับความนิยมสูงสุดเป็นอันดับ 1 ของ worldwide จนถึง ณ ปัจจุบัน   
 
 
-* ติดตามผลงานได้คะ
 
--- กำลังดำเนินการ --
+
+![cover](https://github.com/prakayrat/RProgrammingForDataAnalysisAndVisualization/assets/51775195/107ed1f3-8f77-4181-90ec-debbf193f083)
