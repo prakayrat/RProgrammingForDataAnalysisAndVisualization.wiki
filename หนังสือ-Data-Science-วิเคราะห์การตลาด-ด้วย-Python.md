@@ -8,5 +8,5 @@
 
 
 
+![cover](https://github.com/prakayrat/RProgrammingForDataAnalysisAndVisualization/assets/51775195/4292e14f-33e5-41ee-8129-2c27aaf76211)
 
-![cover](https://github.com/prakayrat/RProgrammingForDataAnalysisAndVisualization/assets/51775195/107ed1f3-8f77-4181-90ec-debbf193f083)
