@@ -13,7 +13,7 @@
 (จำหน่ายผ่าน www.mebmarket.com และ www.ookbee.com)   
 
 ***   
-![cover](https://github.com/prakayrat/Book/assets/51775195/3f12f240-42a5-40bc-801c-106c76680b94)
+![หน้า-หลัง](https://github.com/prakayrat/RProgrammingForDataAnalysisAndVisualization/assets/51775195/18aabfbf-859a-4f58-96a2-56236324cfa5)
 
 
 จุดเด่นของหนังสือ 
